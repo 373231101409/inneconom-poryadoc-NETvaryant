@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Викторина — Инновационная экономика</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <h1>Инновационная экономика</h1>
+      <p class="subtitle">Тест · 200 вопросов · 5 партий</p>
+    </header>
+
+    <!-- Partition tabs -->
+    <div id="partition-tabs" class="partition-tabs"></div>
+
+    <!-- Controls — always visible -->
+    <div class="controls">
+      <button id="btn-restart" class="ctrl-btn primary">↺ Начать партию заново</button>
+      <button id="btn-first"   class="ctrl-btn">⏮ Начать с 1-й партии</button>
+      <button id="btn-finish"  class="ctrl-btn">✓ Завершить партию</button>
+      <button id="btn-next"    class="ctrl-btn primary">Следующая партия →</button>
+    </div>
+
+    <!-- Quiz area -->
+    <div id="quiz-area">
+      <!-- Progress -->
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span id="progress-left">0 из 40 отвечено</span>
+          <span id="progress-right">0%</span>
+        </div>
+        <div class="progress-bar-track">
+          <div id="progress-fill" class="progress-bar-fill" style="width:0%"></div>
+        </div>
+      </div>
+
+      <!-- Question card -->
+      <div class="question-card">
+        <div id="q-number" class="question-number"></div>
+        <div id="q-text" class="question-text"></div>
+      </div>
+
+      <!-- Answers -->
+      <div id="answers" class="answers"></div>
+    </div>
+
+    <!-- Summary -->
+    <div id="summary" class="summary hidden">
+      <h2>Результаты партии</h2>
+      <div class="summary-stats">
+        <div class="stat-box ok">
+          <span id="s-correct" class="val">0</span>
+          <span class="lbl">Правильно</span>
+        </div>
+        <div class="stat-box bad">
+          <span id="s-wrong" class="val">0</span>
+          <span class="lbl">Неверно</span>
+        </div>
+        <div class="stat-box skip">
+          <span id="s-skipped" class="val">0</span>
+          <span class="lbl">Пропущено</span>
+        </div>
+      </div>
+      <p id="s-score" class="summary-score"></p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

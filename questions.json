@@ -1,0 +1,4598 @@
+[
+  {
+    "id": 1,
+    "question": "Что такое инновация?",
+    "answers": [
+      {
+        "text": "Новый товар",
+        "correct": false
+      },
+      {
+        "text": "Новая идея, внедренная в практику",
+        "correct": true
+      },
+      {
+        "text": "Любое изобретение",
+        "correct": false
+      },
+      {
+        "text": "Новая технология",
+        "correct": false
+      }
+    ],
+    "correct": "Новая идея, внедренная в практику"
+  },
+  {
+    "id": 2,
+    "question": "Кто ввёл понятие инновации в экономику?",
+    "answers": [
+      {
+        "text": "Кейнс",
+        "correct": false
+      },
+      {
+        "text": "Маркс",
+        "correct": false
+      },
+      {
+        "text": "Шумпетер",
+        "correct": true
+      },
+      {
+        "text": "Смит",
+        "correct": false
+      }
+    ],
+    "correct": "Шумпетер"
+  },
+  {
+    "id": 3,
+    "question": "Инновационная экономика – это….?",
+    "answers": [
+      {
+        "text": "Экономика ресурсов",
+        "correct": false
+      },
+      {
+        "text": "Экономика знаний",
+        "correct": true
+      },
+      {
+        "text": "Плановая экономика",
+        "correct": false
+      },
+      {
+        "text": "Рыночная экономика",
+        "correct": false
+      }
+    ],
+    "correct": "Экономика знаний"
+  },
+  {
+    "id": 4,
+    "question": "Основной фактор инновационной экономики?",
+    "answers": [
+      {
+        "text": "Земля",
+        "correct": false
+      },
+      {
+        "text": "Капитал",
+        "correct": false
+      },
+      {
+        "text": "Знания",
+        "correct": true
+      },
+      {
+        "text": "Труд",
+        "correct": false
+      }
+    ],
+    "correct": "Знания"
+  },
+  {
+    "id": 5,
+    "question": "Инновация отличается от изобретения тем, что?",
+    "answers": [
+      {
+        "text": "Дешевле",
+        "correct": false
+      },
+      {
+        "text": "Внедрена в практику",
+        "correct": true
+      },
+      {
+        "text": "Старше",
+        "correct": false
+      },
+      {
+        "text": "Менее важна",
+        "correct": false
+      }
+    ],
+    "correct": "Внедрена в практику"
+  },
+  {
+    "id": 6,
+    "question": "Что такое НИОКР?",
+    "answers": [
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Научные исследования",
+        "correct": true
+      },
+      {
+        "text": "Маркетинг",
+        "correct": false
+      },
+      {
+        "text": "Продажа",
+        "correct": false
+      }
+    ],
+    "correct": "Научные исследования"
+  },
+  {
+    "id": 7,
+    "question": "Основная цель инноваций?",
+    "answers": [
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      },
+      {
+        "text": "Повышение эффективности",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение риска",
+        "correct": false
+      }
+    ],
+    "correct": "Повышение эффективности"
+  },
+  {
+    "id": 8,
+    "question": "Инновационная деятельность включает?",
+    "answers": [
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Исследования и внедрение",
+        "correct": true
+      },
+      {
+        "text": "Продажи",
+        "correct": false
+      },
+      {
+        "text": "Управление",
+        "correct": false
+      }
+    ],
+    "correct": "Исследования и внедрение"
+  },
+  {
+    "id": 9,
+    "question": "Инновации бывают?",
+    "answers": [
+      {
+        "text": "Только технологические",
+        "correct": false
+      },
+      {
+        "text": "Только организационные",
+        "correct": false
+      },
+      {
+        "text": "Разные виды",
+        "correct": true
+      },
+      {
+        "text": "Только продуктовые",
+        "correct": false
+      }
+    ],
+    "correct": "Разные виды"
+  },
+  {
+    "id": 10,
+    "question": "Радикальные инновации — это?",
+    "answers": [
+      {
+        "text": "Незначительные изменения",
+        "correct": false
+      },
+      {
+        "text": "Коренные изменения",
+        "correct": true
+      },
+      {
+        "text": "Старые технологии",
+        "correct": false
+      },
+      {
+        "text": "Дешёвые решения",
+        "correct": false
+      }
+    ],
+    "correct": "Коренные изменения"
+  },
+  {
+    "id": 11,
+    "question": "Инновационный процесс начинается с?",
+    "answers": [
+      {
+        "text": "Продажи",
+        "correct": false
+      },
+      {
+        "text": "Идеи",
+        "correct": true
+      },
+      {
+        "text": "Производства",
+        "correct": false
+      },
+      {
+        "text": "Рекламы",
+        "correct": false
+      }
+    ],
+    "correct": "Идеи"
+  },
+  {
+    "id": 12,
+    "question": "Кто является основным источником инноваций?",
+    "answers": [
+      {
+        "text": "Государство",
+        "correct": false
+      },
+      {
+        "text": "Предприниматели",
+        "correct": true
+      },
+      {
+        "text": "Рабочие",
+        "correct": false
+      },
+      {
+        "text": "Банки",
+        "correct": false
+      }
+    ],
+    "correct": "Предприниматели"
+  },
+  {
+    "id": 13,
+    "question": "Основной результат инновации?",
+    "answers": [
+      {
+        "text": "Убыток",
+        "correct": false
+      },
+      {
+        "text": "Новый продукт или услуга",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Рост затрат",
+        "correct": false
+      }
+    ],
+    "correct": "Новый продукт или услуга"
+  },
+  {
+    "id": 14,
+    "question": "Инновационная экономика ориентирована на?",
+    "answers": [
+      {
+        "text": "Сырьё",
+        "correct": false
+      },
+      {
+        "text": "Труд",
+        "correct": false
+      },
+      {
+        "text": "Знания и технологии\n\nЗемлю",
+        "correct": true
+      }
+    ],
+    "correct": "Знания и технологии\n\nЗемлю"
+  },
+  {
+    "id": 15,
+    "question": "Основной ресурс инновационной экономики?",
+    "answers": [
+      {
+        "text": "Деньги",
+        "correct": false
+      },
+      {
+        "text": "Информация",
+        "correct": true
+      },
+      {
+        "text": "Земля",
+        "correct": false
+      },
+      {
+        "text": "Оборудование",
+        "correct": false
+      }
+    ],
+    "correct": "Информация"
+  },
+  {
+    "id": 16,
+    "question": "Инновационная деятельность требует?",
+    "answers": [
+      {
+        "text": "Только капитала",
+        "correct": false
+      },
+      {
+        "text": "Только труда",
+        "correct": false
+      },
+      {
+        "text": "Комплекс ресурсов",
+        "correct": true
+      },
+      {
+        "text": "Только технологий",
+        "correct": false
+      }
+    ],
+    "correct": "Комплекс ресурсов"
+  },
+  {
+    "id": 17,
+    "question": "Инновации приводят к?",
+    "answers": [
+      {
+        "text": "Снижению производительности",
+        "correct": false
+      },
+      {
+        "text": "Росту эффективности",
+        "correct": true
+      },
+      {
+        "text": "Увеличению затрат",
+        "correct": false
+      },
+      {
+        "text": "Снижению прибыли",
+        "correct": false
+      }
+    ],
+    "correct": "Росту эффективности"
+  },
+  {
+    "id": 18,
+    "question": "Основной субъект инноваций?",
+    "answers": [
+      {
+        "text": "Потребитель",
+        "correct": false
+      },
+      {
+        "text": "Предприятие",
+        "correct": true
+      },
+      {
+        "text": "Государство",
+        "correct": false
+      },
+      {
+        "text": "Банк",
+        "correct": false
+      }
+    ],
+    "correct": "Предприятие"
+  },
+  {
+    "id": 19,
+    "question": "Инновации являются фактором?",
+    "answers": [
+      {
+        "text": "Спада",
+        "correct": false
+      },
+      {
+        "text": "Экономического роста",
+        "correct": true
+      },
+      {
+        "text": "Кризиса",
+        "correct": false
+      },
+      {
+        "text": "Безработицы",
+        "correct": false
+      }
+    ],
+    "correct": "Экономического роста"
+  },
+  {
+    "id": 20,
+    "question": "Инновационная экономика основана на?",
+    "answers": [
+      {
+        "text": "Сельском хозяйстве",
+        "correct": false
+      },
+      {
+        "text": "Промышленности",
+        "correct": false
+      },
+      {
+        "text": "Науке",
+        "correct": true
+      },
+      {
+        "text": "Торговле",
+        "correct": false
+      }
+    ],
+    "correct": "Науке"
+  },
+  {
+    "id": 21,
+    "question": "Инновация — это?",
+    "answers": [
+      {
+        "text": "Любая идея",
+        "correct": false
+      },
+      {
+        "text": "Реализованная идея",
+        "correct": true
+      },
+      {
+        "text": "Теория",
+        "correct": false
+      },
+      {
+        "text": "Гипотеза",
+        "correct": false
+      }
+    ],
+    "correct": "Реализованная идея"
+  },
+  {
+    "id": 22,
+    "question": "Основная цель НИОКР?",
+    "answers": [
+      {
+        "text": "Продажа",
+        "correct": false
+      },
+      {
+        "text": "Создание новых знаний",
+        "correct": true
+      },
+      {
+        "text": "Реклама",
+        "correct": false
+      },
+      {
+        "text": "Производство",
+        "correct": false
+      }
+    ],
+    "correct": "Создание новых знаний"
+  },
+  {
+    "id": 23,
+    "question": "Инновации повышают?",
+    "answers": [
+      {
+        "text": "Издержки",
+        "correct": false
+      },
+      {
+        "text": "Конкурентоспособность",
+        "correct": true
+      },
+      {
+        "text": "Риски",
+        "correct": false
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      }
+    ],
+    "correct": "Конкурентоспособность"
+  },
+  {
+    "id": 24,
+    "question": "Инновационная деятельность включает?",
+    "answers": [
+      {
+        "text": "Только исследования",
+        "correct": false
+      },
+      {
+        "text": "Исследования и внедрение",
+        "correct": true
+      },
+      {
+        "text": "Только продажи",
+        "correct": false
+      },
+      {
+        "text": "Только управление",
+        "correct": false
+      }
+    ],
+    "correct": "Исследования и внедрение"
+  },
+  {
+    "id": 25,
+    "question": "Инновации бывают?",
+    "answers": [
+      {
+        "text": "Только новые",
+        "correct": false
+      },
+      {
+        "text": "Разные по видам",
+        "correct": true
+      },
+      {
+        "text": "Только старые",
+        "correct": false
+      },
+      {
+        "text": "Только дешёвые",
+        "correct": false
+      }
+    ],
+    "correct": "Разные по видам"
+  },
+  {
+    "id": 26,
+    "question": "Роль инноваций в экономике?",
+    "answers": [
+      {
+        "text": "Незначительная",
+        "correct": false
+      },
+      {
+        "text": "Ключевая",
+        "correct": true
+      },
+      {
+        "text": "Отсутствует",
+        "correct": false
+      },
+      {
+        "text": "Вредная",
+        "correct": false
+      }
+    ],
+    "correct": "Ключевая"
+  },
+  {
+    "id": 27,
+    "question": "Инновации влияют на?",
+    "answers": [
+      {
+        "text": "Только прибыль",
+        "correct": false
+      },
+      {
+        "text": "Все сферы экономики",
+        "correct": true
+      },
+      {
+        "text": "Только производство",
+        "correct": false
+      },
+      {
+        "text": "Только рынок",
+        "correct": false
+      }
+    ],
+    "correct": "Все сферы экономики"
+  },
+  {
+    "id": 28,
+    "question": "Основной драйвер инноваций?",
+    "answers": [
+      {
+        "text": "Случайность",
+        "correct": false
+      },
+      {
+        "text": "Конкуренция",
+        "correct": true
+      },
+      {
+        "text": "Погода",
+        "correct": false
+      },
+      {
+        "text": "Государство",
+        "correct": false
+      }
+    ],
+    "correct": "Конкуренция"
+  },
+  {
+    "id": 29,
+    "question": "Что такое передовой опыт (нау-хау);",
+    "answers": [
+      {
+        "text": "Популярные знания, наука и навыки, не защищённые патентами",
+        "correct": true
+      },
+      {
+        "text": "Знания, наука и навыки, не использованные в производственном   процессе",
+        "correct": false
+      },
+      {
+        "text": "Распространенные знания, наука и навыки",
+        "correct": false
+      },
+      {
+        "text": "Популяризированные знания",
+        "correct": false
+      }
+    ],
+    "correct": "Популярные знания, наука и навыки, не защищённые патентами"
+  },
+  {
+    "id": 30,
+    "question": "Основной результат инновационного процесса?",
+    "answers": [
+      {
+        "text": "Убыток",
+        "correct": false
+      },
+      {
+        "text": "Новая ценность",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      }
+    ],
+    "correct": "Новая ценность"
+  },
+  {
+    "id": 31,
+    "question": "Инновации могут быть?",
+    "answers": [
+      {
+        "text": "Только полезными",
+        "correct": false
+      },
+      {
+        "text": "Полезными и рискованными",
+        "correct": true
+      },
+      {
+        "text": "Только вредными",
+        "correct": false
+      },
+      {
+        "text": "Только дешевыми",
+        "correct": false
+      }
+    ],
+    "correct": "Полезными и рискованными"
+  },
+  {
+    "id": 32,
+    "question": "Основной элемент инновации?",
+    "answers": [
+      {
+        "text": "Реклама",
+        "correct": false
+      },
+      {
+        "text": "Новизна",
+        "correct": true
+      },
+      {
+        "text": "Цена",
+        "correct": false
+      },
+      {
+        "text": "Продажа",
+        "correct": false
+      }
+    ],
+    "correct": "Новизна"
+  },
+  {
+    "id": 33,
+    "question": "Инновации способствуют?",
+    "answers": [
+      {
+        "text": "Застою",
+        "correct": false
+      },
+      {
+        "text": "Развитию",
+        "correct": true
+      },
+      {
+        "text": "Спаду",
+        "correct": false
+      },
+      {
+        "text": "Убыткам",
+        "correct": false
+      }
+    ],
+    "correct": "Развитию"
+  },
+  {
+    "id": 34,
+    "question": "Инновационная экономика развивается благодаря?",
+    "answers": [
+      {
+        "text": "Традициям",
+        "correct": false
+      },
+      {
+        "text": "Научному прогрессу",
+        "correct": true
+      },
+      {
+        "text": "Сельскому хозяйству",
+        "correct": false
+      },
+      {
+        "text": "Торговле",
+        "correct": false
+      }
+    ],
+    "correct": "Научному прогрессу"
+  },
+  {
+    "id": 35,
+    "question": "Инновации важны для?",
+    "answers": [
+      {
+        "text": "Только бизнеса",
+        "correct": false
+      },
+      {
+        "text": "Всей экономики",
+        "correct": true
+      },
+      {
+        "text": "Только государства",
+        "correct": false
+      },
+      {
+        "text": "Только науки",
+        "correct": false
+      }
+    ],
+    "correct": "Всей экономики"
+  },
+  {
+    "id": 36,
+    "question": "Инновационный продукт — это?",
+    "answers": [
+      {
+        "text": "Старый товар",
+        "correct": false
+      },
+      {
+        "text": "Новый или улучшенный товар",
+        "correct": true
+      },
+      {
+        "text": "Дешёвый товар",
+        "correct": false
+      },
+      {
+        "text": "Массовый товар",
+        "correct": false
+      }
+    ],
+    "correct": "Новый или улучшенный товар"
+  },
+  {
+    "id": 37,
+    "question": "Инновации связаны с?",
+    "answers": [
+      {
+        "text": "Прошлым",
+        "correct": false
+      },
+      {
+        "text": "Будущим",
+        "correct": true
+      },
+      {
+        "text": "Настоящим",
+        "correct": false
+      },
+      {
+        "text": "Традициями",
+        "correct": false
+      }
+    ],
+    "correct": "Будущим"
+  },
+  {
+    "id": 38,
+    "question": "Что такое селекционное достижение?",
+    "answers": [
+      {
+        "text": "новых видов растений и животных",
+        "correct": true
+      },
+      {
+        "text": "исчезновение видов растений",
+        "correct": false
+      },
+      {
+        "text": "изменения в животном мире",
+        "correct": false
+      },
+      {
+        "text": "исчезновение старых сортов",
+        "correct": false
+      }
+    ],
+    "correct": "новых видов растений и животных"
+  },
+  {
+    "id": 39,
+    "question": "Основная характеристика инновации?",
+    "answers": [
+      {
+        "text": "Стоимость",
+        "correct": false
+      },
+      {
+        "text": "Новизна и полезность",
+        "correct": true
+      },
+      {
+        "text": "Размер",
+        "correct": false
+      },
+      {
+        "text": "Количество",
+        "correct": false
+      }
+    ],
+    "correct": "Новизна и полезность"
+  },
+  {
+    "id": 40,
+    "question": "Инновации могут быть внедрены?",
+    "answers": [
+      {
+        "text": "Только в промышленности",
+        "correct": false
+      },
+      {
+        "text": "Во всех сферах",
+        "correct": true
+      },
+      {
+        "text": "Только в науке",
+        "correct": false
+      },
+      {
+        "text": "Только в IT",
+        "correct": false
+      }
+    ],
+    "correct": "Во всех сферах"
+  },
+  {
+    "id": 41,
+    "question": "Основной источник инноваций?",
+    "answers": [
+      {
+        "text": "Традиции",
+        "correct": false
+      },
+      {
+        "text": "Наука",
+        "correct": true
+      },
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Реклама",
+        "correct": false
+      }
+    ],
+    "correct": "Наука"
+  },
+  {
+    "id": 42,
+    "question": "Инновационная экономика формируется благодаря?",
+    "answers": [
+      {
+        "text": "Ресурсам",
+        "correct": false
+      },
+      {
+        "text": "Знаниям",
+        "correct": true
+      },
+      {
+        "text": "Земле",
+        "correct": false
+      },
+      {
+        "text": "Капиталу",
+        "correct": false
+      }
+    ],
+    "correct": "Знаниям"
+  },
+  {
+    "id": 43,
+    "question": "Инновации повышают?",
+    "answers": [
+      {
+        "text": "Конкуренцию",
+        "correct": false
+      },
+      {
+        "text": "Эффективность",
+        "correct": true
+      },
+      {
+        "text": "Риски",
+        "correct": false
+      },
+      {
+        "text": "Затраты",
+        "correct": false
+      }
+    ],
+    "correct": "Эффективность"
+  },
+  {
+    "id": 44,
+    "question": "Основная задача инноваций?",
+    "answers": [
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      },
+      {
+        "text": "Создание ценности",
+        "correct": true
+      },
+      {
+        "text": "Снижение прибыли",
+        "correct": false
+      },
+      {
+        "text": "Увеличение рисков",
+        "correct": false
+      }
+    ],
+    "correct": "Создание ценности"
+  },
+  {
+    "id": 45,
+    "question": "Инновации способствуют?",
+    "answers": [
+      {
+        "text": "Упадку",
+        "correct": false
+      },
+      {
+        "text": "Росту экономики",
+        "correct": true
+      },
+      {
+        "text": "Стагнации",
+        "correct": false
+      },
+      {
+        "text": "Безработице",
+        "correct": false
+      }
+    ],
+    "correct": "Росту экономики"
+  },
+  {
+    "id": 46,
+    "question": "Инновации являются?",
+    "answers": [
+      {
+        "text": "Случайными",
+        "correct": false
+      },
+      {
+        "text": "Управляемыми",
+        "correct": true
+      },
+      {
+        "text": "Ненужными",
+        "correct": false
+      },
+      {
+        "text": "Убыточными",
+        "correct": false
+      }
+    ],
+    "correct": "Управляемыми"
+  },
+  {
+    "id": 47,
+    "question": "Основной результат внедрения инноваций?",
+    "answers": [
+      {
+        "text": "Убыток",
+        "correct": false
+      },
+      {
+        "text": "Повышение эффективности",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Рост затрат",
+        "correct": false
+      }
+    ],
+    "correct": "Повышение эффективности"
+  },
+  {
+    "id": 48,
+    "question": "Каков результат инновационного проекта?",
+    "answers": [
+      {
+        "text": "товаров",
+        "correct": true
+      },
+      {
+        "text": "объект",
+        "correct": false
+      },
+      {
+        "text": "Субъектная экспертиза",
+        "correct": false
+      },
+      {
+        "text": "Только денег",
+        "correct": false
+      }
+    ],
+    "correct": "товаров"
+  },
+  {
+    "id": 49,
+    "question": "Инновационная экономика характеризуется?",
+    "answers": [
+      {
+        "text": "Стабильностью",
+        "correct": false
+      },
+      {
+        "text": "Динамичностью",
+        "correct": true
+      },
+      {
+        "text": "Медленным развитием",
+        "correct": false
+      },
+      {
+        "text": "Отсутствием изменений",
+        "correct": false
+      }
+    ],
+    "correct": "Динамичностью"
+  },
+  {
+    "id": 50,
+    "question": "Инновации влияют на?",
+    "answers": [
+      {
+        "text": "Только бизнес",
+        "correct": false
+      },
+      {
+        "text": "Экономику и общество",
+        "correct": true
+      },
+      {
+        "text": "Только государство",
+        "correct": false
+      },
+      {
+        "text": "Только рынок",
+        "correct": false
+      }
+    ],
+    "correct": "Экономику и общество"
+  },
+  {
+    "id": 51,
+    "question": "Продуктовая инновация — это?",
+    "answers": [
+      {
+        "text": "Новый товар",
+        "correct": true
+      },
+      {
+        "text": "Новый процесс",
+        "correct": false
+      },
+      {
+        "text": "Новая структура",
+        "correct": false
+      },
+      {
+        "text": "Новый рынок",
+        "correct": false
+      }
+    ],
+    "correct": "Новый товар"
+  },
+  {
+    "id": 52,
+    "question": "Процессная инновация?",
+    "answers": [
+      {
+        "text": "Новый товар",
+        "correct": false
+      },
+      {
+        "text": "Новый способ производства",
+        "correct": true
+      },
+      {
+        "text": "Новая цена",
+        "correct": false
+      },
+      {
+        "text": "Новый рынок",
+        "correct": false
+      }
+    ],
+    "correct": "Новый способ производства"
+  },
+  {
+    "id": 53,
+    "question": "Маркетинговая инновация?",
+    "answers": [
+      {
+        "text": "Новый товар",
+        "correct": false
+      },
+      {
+        "text": "Новый метод продаж",
+        "correct": true
+      },
+      {
+        "text": "Новый процесс",
+        "correct": false
+      },
+      {
+        "text": "Новый станок",
+        "correct": false
+      }
+    ],
+    "correct": "Новый метод продаж"
+  },
+  {
+    "id": 54,
+    "question": "Организационная инновация?",
+    "answers": [
+      {
+        "text": "Новый продукт",
+        "correct": false
+      },
+      {
+        "text": "Новая структура управления",
+        "correct": true
+      },
+      {
+        "text": "Новый рынок",
+        "correct": false
+      },
+      {
+        "text": "Новый дизайн",
+        "correct": false
+      }
+    ],
+    "correct": "Новая структура управления"
+  },
+  {
+    "id": 55,
+    "question": "Инкрементальные инновации — это?",
+    "answers": [
+      {
+        "text": "Революционные",
+        "correct": false
+      },
+      {
+        "text": "Постепенные улучшения",
+        "correct": true
+      },
+      {
+        "text": "Старые",
+        "correct": false
+      },
+      {
+        "text": "Убыточные",
+        "correct": false
+      }
+    ],
+    "correct": "Постепенные улучшения"
+  },
+  {
+    "id": 56,
+    "question": "Технологическая инновация связана с?",
+    "answers": [
+      {
+        "text": "Дизайном",
+        "correct": false
+      },
+      {
+        "text": "Производством",
+        "correct": true
+      },
+      {
+        "text": "Продажами",
+        "correct": false
+      },
+      {
+        "text": "Рекламой",
+        "correct": false
+      }
+    ],
+    "correct": "Производством"
+  },
+  {
+    "id": 57,
+    "question": "Социальные инновации направлены на?",
+    "answers": [
+      {
+        "text": "Прибыль",
+        "correct": false
+      },
+      {
+        "text": "Общество",
+        "correct": true
+      },
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Финансы",
+        "correct": false
+      }
+    ],
+    "correct": "Общество"
+  },
+  {
+    "id": 58,
+    "question": "Экологические инновации?",
+    "answers": [
+      {
+        "text": "Увеличивают загрязнение",
+        "correct": false
+      },
+      {
+        "text": "Снижают вред окружающей среде",
+        "correct": true
+      },
+      {
+        "text": "Увеличивают расходы",
+        "correct": false
+      },
+      {
+        "text": "Не важны",
+        "correct": false
+      }
+    ],
+    "correct": "Снижают вред окружающей среде"
+  },
+  {
+    "id": 59,
+    "question": "Открытые инновации?",
+    "answers": [
+      {
+        "text": "Только внутри фирмы",
+        "correct": false
+      },
+      {
+        "text": "С внешними партнёрами",
+        "correct": true
+      },
+      {
+        "text": "Без исследований",
+        "correct": false
+      },
+      {
+        "text": "Без прибыли",
+        "correct": false
+      }
+    ],
+    "correct": "С внешними партнёрами"
+  },
+  {
+    "id": 60,
+    "question": "Закрытые инновации?",
+    "answers": [
+      {
+        "text": "Внутри компании",
+        "correct": true
+      },
+      {
+        "text": "Внешние",
+        "correct": false
+      },
+      {
+        "text": "Бесплатные",
+        "correct": false
+      },
+      {
+        "text": "Государственные",
+        "correct": false
+      }
+    ],
+    "correct": "Внутри компании"
+  },
+  {
+    "id": 61,
+    "question": "Инновационный цикл включает?",
+    "answers": [
+      {
+        "text": "Один этап",
+        "correct": false
+      },
+      {
+        "text": "Несколько этапов",
+        "correct": true
+      },
+      {
+        "text": "Только производство",
+        "correct": false
+      },
+      {
+        "text": "Только продажу",
+        "correct": false
+      }
+    ],
+    "correct": "Несколько этапов"
+  },
+  {
+    "id": 62,
+    "question": "Основной этап инновационного процесса?",
+    "answers": [
+      {
+        "text": "Продажа",
+        "correct": false
+      },
+      {
+        "text": "Исследование",
+        "correct": true
+      },
+      {
+        "text": "Реклама",
+        "correct": false
+      },
+      {
+        "text": "Контроль",
+        "correct": false
+      }
+    ],
+    "correct": "Исследование"
+  },
+  {
+    "id": 63,
+    "question": "Стартап — это?",
+    "answers": [
+      {
+        "text": "Крупная компания",
+        "correct": false
+      },
+      {
+        "text": "Новый бизнес",
+        "correct": true
+      },
+      {
+        "text": "Государственное предприятие",
+        "correct": false
+      },
+      {
+        "text": "Банк",
+        "correct": false
+      }
+    ],
+    "correct": "Новый бизнес"
+  },
+  {
+    "id": 64,
+    "question": "Венчурные инвестиции — это?",
+    "answers": [
+      {
+        "text": "Безрисковые",
+        "correct": false
+      },
+      {
+        "text": "Рисковые вложения",
+        "correct": true
+      },
+      {
+        "text": "Государственные средства",
+        "correct": false
+      },
+      {
+        "text": "Кредиты",
+        "correct": false
+      }
+    ],
+    "correct": "Рисковые вложения"
+  },
+  {
+    "id": 65,
+    "question": "Бизнес-инкубатор — это?",
+    "answers": [
+      {
+        "text": "Завод",
+        "correct": false
+      },
+      {
+        "text": "Организация поддержки стартапов",
+        "correct": true
+      },
+      {
+        "text": "Банк",
+        "correct": false
+      },
+      {
+        "text": "Университет",
+        "correct": false
+      }
+    ],
+    "correct": "Организация поддержки стартапов"
+  },
+  {
+    "id": 66,
+    "question": "Технопарк — это?",
+    "answers": [
+      {
+        "text": "Рынок",
+        "correct": false
+      },
+      {
+        "text": "Центр инноваций",
+        "correct": true
+      },
+      {
+        "text": "Завод",
+        "correct": false
+      },
+      {
+        "text": "Банк",
+        "correct": false
+      }
+    ],
+    "correct": "Центр инноваций"
+  },
+  {
+    "id": 67,
+    "question": "Кластер — это?",
+    "answers": [
+      {
+        "text": "Одна компания",
+        "correct": false
+      },
+      {
+        "text": "Группа взаимосвязанных компаний",
+        "correct": true
+      },
+      {
+        "text": "Государство",
+        "correct": false
+      },
+      {
+        "text": "Рынок",
+        "correct": false
+      }
+    ],
+    "correct": "Группа взаимосвязанных компаний"
+  },
+  {
+    "id": 68,
+    "question": "Что такое иерархическая, функциональная и структура обеспечения инноваций?",
+    "answers": [
+      {
+        "text": "Система",
+        "correct": true
+      },
+      {
+        "text": "тактика",
+        "correct": false
+      },
+      {
+        "text": "функция",
+        "correct": false
+      },
+      {
+        "text": "операторское отделение",
+        "correct": false
+      }
+    ],
+    "correct": "Система"
+  },
+  {
+    "id": 69,
+    "question": "Инновационная стратегия — это?",
+    "answers": [
+      {
+        "text": "План развития инноваций",
+        "correct": true
+      },
+      {
+        "text": "Финансовый план",
+        "correct": false
+      },
+      {
+        "text": "План продаж",
+        "correct": false
+      },
+      {
+        "text": "Рекламный план",
+        "correct": false
+      }
+    ],
+    "correct": "План развития инноваций"
+  },
+  {
+    "id": 70,
+    "question": "Основной риск инноваций?",
+    "answers": [
+      {
+        "text": "Прибыль",
+        "correct": false
+      },
+      {
+        "text": "Неопределённость",
+        "correct": true
+      },
+      {
+        "text": "Успех",
+        "correct": false
+      },
+      {
+        "text": "Продажи",
+        "correct": false
+      }
+    ],
+    "correct": "Неопределённость"
+  },
+  {
+    "id": 71,
+    "question": "Инновационный проект — это?",
+    "answers": [
+      {
+        "text": "Любой проект",
+        "correct": false
+      },
+      {
+        "text": "Проект по внедрению новшеств",
+        "correct": true
+      },
+      {
+        "text": "Финансовый проект",
+        "correct": false
+      },
+      {
+        "text": "Рекламный проект",
+        "correct": false
+      }
+    ],
+    "correct": "Проект по внедрению новшеств"
+  },
+  {
+    "id": 72,
+    "question": "Управление инновациями включает?",
+    "answers": [
+      {
+        "text": "Только финансы",
+        "correct": false
+      },
+      {
+        "text": "Планирование и контроль",
+        "correct": true
+      },
+      {
+        "text": "Только производство",
+        "correct": false
+      },
+      {
+        "text": "Только продажи",
+        "correct": false
+      }
+    ],
+    "correct": "Планирование и контроль"
+  },
+  {
+    "id": 73,
+    "question": "Основная цель инновационного менеджмента?",
+    "answers": [
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      },
+      {
+        "text": "Эффективное внедрение инноваций",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение рисков",
+        "correct": false
+      }
+    ],
+    "correct": "Эффективное внедрение инноваций"
+  },
+  {
+    "id": 74,
+    "question": "Инновационная политика — это?",
+    "answers": [
+      {
+        "text": "Реклама",
+        "correct": false
+      },
+      {
+        "text": "Деятельность по развитию инноваций",
+        "correct": true
+      },
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Продажи",
+        "correct": false
+      }
+    ],
+    "correct": "Деятельность по развитию инноваций"
+  },
+  {
+    "id": 75,
+    "question": "Государство поддерживает инновации через?",
+    "answers": [
+      {
+        "text": "Налоги",
+        "correct": false
+      },
+      {
+        "text": "Программы и субсидии",
+        "correct": true
+      },
+      {
+        "text": "Штрафы",
+        "correct": false
+      },
+      {
+        "text": "Ограничения",
+        "correct": false
+      }
+    ],
+    "correct": "Программы и субсидии"
+  },
+  {
+    "id": 76,
+    "question": "Инновационный потенциал — это?",
+    "answers": [
+      {
+        "text": "Доход",
+        "correct": false
+      },
+      {
+        "text": "Возможности развития",
+        "correct": true
+      },
+      {
+        "text": "Расходы",
+        "correct": false
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      }
+    ],
+    "correct": "Возможности развития"
+  },
+  {
+    "id": 77,
+    "question": "Основной источник финансирования инноваций?",
+    "answers": [
+      {
+        "text": "Только кредиты",
+        "correct": false
+      },
+      {
+        "text": "Разные источники",
+        "correct": true
+      },
+      {
+        "text": "Только бюджет",
+        "correct": false
+      },
+      {
+        "text": "Только прибыль",
+        "correct": false
+      }
+    ],
+    "correct": "Разные источники"
+  },
+  {
+    "id": 78,
+    "question": "Коммерциализация инноваций — это?",
+    "answers": [
+      {
+        "text": "Исследование",
+        "correct": false
+      },
+      {
+        "text": "Выведение на рынок",
+        "correct": true
+      },
+      {
+        "text": "Разработка",
+        "correct": false
+      },
+      {
+        "text": "Анализ",
+        "correct": false
+      }
+    ],
+    "correct": "Выведение на рынок"
+  },
+  {
+    "id": 79,
+    "question": "Инновационный продукт должен быть?",
+    "answers": [
+      {
+        "text": "Дорогим",
+        "correct": false
+      },
+      {
+        "text": "Полезным",
+        "correct": true
+      },
+      {
+        "text": "Старым",
+        "correct": false
+      },
+      {
+        "text": "Массовым",
+        "correct": false
+      }
+    ],
+    "correct": "Полезным"
+  },
+  {
+    "id": 80,
+    "question": "Инновации влияют на?",
+    "answers": [
+      {
+        "text": "Только производство",
+        "correct": false
+      },
+      {
+        "text": "Все сферы экономики",
+        "correct": true
+      },
+      {
+        "text": "Только рынок",
+        "correct": false
+      },
+      {
+        "text": "Только финансы",
+        "correct": false
+      }
+    ],
+    "correct": "Все сферы экономики"
+  },
+  {
+    "id": 81,
+    "question": "Конкуренция стимулирует?",
+    "answers": [
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Инновации",
+        "correct": true
+      },
+      {
+        "text": "Стагнацию",
+        "correct": false
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      }
+    ],
+    "correct": "Инновации"
+  },
+  {
+    "id": 82,
+    "question": "Инновации повышают?",
+    "answers": [
+      {
+        "text": "Риски",
+        "correct": false
+      },
+      {
+        "text": "Эффективность",
+        "correct": true
+      },
+      {
+        "text": "Затраты",
+        "correct": false
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      }
+    ],
+    "correct": "Эффективность"
+  },
+  {
+    "id": 83,
+    "question": "Основной фактор успеха инноваций?",
+    "answers": [
+      {
+        "text": "Случайность",
+        "correct": false
+      },
+      {
+        "text": "Управление",
+        "correct": true
+      },
+      {
+        "text": "Цена",
+        "correct": false
+      },
+      {
+        "text": "Реклама",
+        "correct": false
+      }
+    ],
+    "correct": "Управление"
+  },
+  {
+    "id": 84,
+    "question": "В каких целях защищаются открытия?",
+    "answers": [
+      {
+        "text": "Подтверждение согласованности научного содержания, установление приоритета Автора и Государства",
+        "correct": true
+      },
+      {
+        "text": "В целях представления открытий общественности",
+        "correct": false
+      },
+      {
+        "text": "В целях коммерции и прибыли",
+        "correct": false
+      },
+      {
+        "text": "В целях защиты своих прав",
+        "correct": false
+      }
+    ],
+    "correct": "Подтверждение согласованности научного содержания, установление приоритета Автора и Государства"
+  },
+  {
+    "id": 85,
+    "question": "Инновационная среда — это?",
+    "answers": [
+      {
+        "text": "Рынок",
+        "correct": false
+      },
+      {
+        "text": "Условия для инноваций",
+        "correct": true
+      },
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Продажи",
+        "correct": false
+      }
+    ],
+    "correct": "Условия для инноваций"
+  },
+  {
+    "id": 86,
+    "question": "Основной результат инноваций?",
+    "answers": [
+      {
+        "text": "Убыток",
+        "correct": false
+      },
+      {
+        "text": "Новая ценность",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      }
+    ],
+    "correct": "Новая ценность"
+  },
+  {
+    "id": 87,
+    "question": "Инновации способствуют?",
+    "answers": [
+      {
+        "text": "Спаду",
+        "correct": false
+      },
+      {
+        "text": "Развитию",
+        "correct": true
+      },
+      {
+        "text": "Упадку",
+        "correct": false
+      },
+      {
+        "text": "Стагнации",
+        "correct": false
+      }
+    ],
+    "correct": "Развитию"
+  },
+  {
+    "id": 88,
+    "question": "Инновационный процесс требует?",
+    "answers": [
+      {
+        "text": "Минимум ресурсов",
+        "correct": false
+      },
+      {
+        "text": "Комплекс ресурсов",
+        "correct": true
+      },
+      {
+        "text": "Только труд",
+        "correct": false
+      },
+      {
+        "text": "Только деньги",
+        "correct": false
+      }
+    ],
+    "correct": "Комплекс ресурсов"
+  },
+  {
+    "id": 89,
+    "question": "Основная цель инноваций?",
+    "answers": [
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      },
+      {
+        "text": "Повышение эффективности",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение рисков",
+        "correct": false
+      }
+    ],
+    "correct": "Повышение эффективности"
+  },
+  {
+    "id": 90,
+    "question": "Инновации связаны с?",
+    "answers": [
+      {
+        "text": "Прошлым",
+        "correct": false
+      },
+      {
+        "text": "Будущим",
+        "correct": true
+      },
+      {
+        "text": "Традициями",
+        "correct": false
+      },
+      {
+        "text": "Стабильностью",
+        "correct": false
+      }
+    ],
+    "correct": "Будущим"
+  },
+  {
+    "id": 91,
+    "question": "Инновации внедряются?",
+    "answers": [
+      {
+        "text": "Только в науке",
+        "correct": false
+      },
+      {
+        "text": "Во всех сферах",
+        "correct": true
+      },
+      {
+        "text": "Только в промышленности",
+        "correct": false
+      },
+      {
+        "text": "Только в IT",
+        "correct": false
+      }
+    ],
+    "correct": "Во всех сферах"
+  },
+  {
+    "id": 92,
+    "question": "Основной результат внедрения инноваций?",
+    "answers": [
+      {
+        "text": "Убыток",
+        "correct": false
+      },
+      {
+        "text": "Рост эффективности",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      }
+    ],
+    "correct": "Рост эффективности"
+  },
+  {
+    "id": 93,
+    "question": "Инновационная деятельность включает?",
+    "answers": [
+      {
+        "text": "Только исследования",
+        "correct": false
+      },
+      {
+        "text": "Исследования и внедрение",
+        "correct": true
+      },
+      {
+        "text": "Только продажи",
+        "correct": false
+      },
+      {
+        "text": "Только управление",
+        "correct": false
+      }
+    ],
+    "correct": "Исследования и внедрение"
+  },
+  {
+    "id": 94,
+    "question": "Инновации повышают?",
+    "answers": [
+      {
+        "text": "Издержки",
+        "correct": false
+      },
+      {
+        "text": "Конкурентоспособность",
+        "correct": true
+      },
+      {
+        "text": "Риски",
+        "correct": false
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      }
+    ],
+    "correct": "Конкурентоспособность"
+  },
+  {
+    "id": 95,
+    "question": "Инновации требуют?",
+    "answers": [
+      {
+        "text": "Только идей",
+        "correct": false
+      },
+      {
+        "text": "Идей и реализации",
+        "correct": true
+      },
+      {
+        "text": "Только денег",
+        "correct": false
+      },
+      {
+        "text": "Только труда",
+        "correct": false
+      }
+    ],
+    "correct": "Идей и реализации"
+  },
+  {
+    "id": 96,
+    "question": "Инновационная экономика характеризуется?",
+    "answers": [
+      {
+        "text": "Стабильностью",
+        "correct": false
+      },
+      {
+        "text": "Динамичностью",
+        "correct": true
+      },
+      {
+        "text": "Медленным развитием",
+        "correct": false
+      },
+      {
+        "text": "Отсутствием изменений",
+        "correct": false
+      }
+    ],
+    "correct": "Динамичностью"
+  },
+  {
+    "id": 97,
+    "question": "Основной фактор инновационной экономики?",
+    "answers": [
+      {
+        "text": "Земля",
+        "correct": false
+      },
+      {
+        "text": "Знания",
+        "correct": true
+      },
+      {
+        "text": "Труд",
+        "correct": false
+      },
+      {
+        "text": "Капитал",
+        "correct": false
+      }
+    ],
+    "correct": "Знания"
+  },
+  {
+    "id": 98,
+    "question": "Инновации способствуют?",
+    "answers": [
+      {
+        "text": "Стагнации",
+        "correct": false
+      },
+      {
+        "text": "Экономическому росту",
+        "correct": true
+      },
+      {
+        "text": "Спаду",
+        "correct": false
+      },
+      {
+        "text": "Безработице",
+        "correct": false
+      }
+    ],
+    "correct": "Экономическому росту"
+  },
+  {
+    "id": 99,
+    "question": "Качество продукта...",
+    "answers": [
+      {
+        "text": "способность продукта удовлетворять потребности общества и личности",
+        "correct": true
+      },
+      {
+        "text": "общедоступный продукт",
+        "correct": false
+      },
+      {
+        "text": "удовлетворительность продукта",
+        "correct": false
+      },
+      {
+        "text": "удовлетворительная способность",
+        "correct": false
+      }
+    ],
+    "correct": "способность продукта удовлетворять потребности общества и личности"
+  },
+  {
+    "id": 100,
+    "question": "Инновации являются?",
+    "answers": [
+      {
+        "text": "Ненужными",
+        "correct": false
+      },
+      {
+        "text": "Важным фактором развития",
+        "correct": true
+      },
+      {
+        "text": "Убыточными",
+        "correct": false
+      },
+      {
+        "text": "Случайными",
+        "correct": false
+      }
+    ],
+    "correct": "Важным фактором развития"
+  },
+  {
+    "id": 101,
+    "question": "Инновационный менеджмент — это?",
+    "answers": [
+      {
+        "text": "Управление финансами",
+        "correct": false
+      },
+      {
+        "text": "Управление инновациями",
+        "correct": true
+      },
+      {
+        "text": "Управление персоналом",
+        "correct": false
+      },
+      {
+        "text": "Управление рынком",
+        "correct": false
+      }
+    ],
+    "correct": "Управление инновациями"
+  },
+  {
+    "id": 102,
+    "question": "Основной этап инновационного процесса?",
+    "answers": [
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Исследование",
+        "correct": true
+      },
+      {
+        "text": "Продажа",
+        "correct": false
+      },
+      {
+        "text": "Контроль",
+        "correct": false
+      }
+    ],
+    "correct": "Исследование"
+  },
+  {
+    "id": 103,
+    "question": "Жизненный цикл инновации включает?",
+    "answers": [
+      {
+        "text": "1 этап",
+        "correct": false
+      },
+      {
+        "text": "Несколько этапов",
+        "correct": true
+      },
+      {
+        "text": "Нет этапов",
+        "correct": false
+      },
+      {
+        "text": "Только продажу",
+        "correct": false
+      }
+    ],
+    "correct": "Несколько этапов"
+  },
+  {
+    "id": 104,
+    "question": "Стартап — это?",
+    "answers": [
+      {
+        "text": "Большая компания",
+        "correct": false
+      },
+      {
+        "text": "Новый бизнес",
+        "correct": true
+      },
+      {
+        "text": "Государственная фирма",
+        "correct": false
+      },
+      {
+        "text": "Банк",
+        "correct": false
+      }
+    ],
+    "correct": "Новый бизнес"
+  },
+  {
+    "id": 105,
+    "question": "Венчурный капитал — это?",
+    "answers": [
+      {
+        "text": "Государственный",
+        "correct": false
+      },
+      {
+        "text": "Рисковый капитал",
+        "correct": true
+      },
+      {
+        "text": "Банковский кредит",
+        "correct": false
+      },
+      {
+        "text": "Налог",
+        "correct": false
+      }
+    ],
+    "correct": "Рисковый капитал"
+  },
+  {
+    "id": 106,
+    "question": "Бизнес-инкубатор — это?",
+    "answers": [
+      {
+        "text": "Завод",
+        "correct": false
+      },
+      {
+        "text": "Поддержка стартапов",
+        "correct": true
+      },
+      {
+        "text": "Банк",
+        "correct": false
+      },
+      {
+        "text": "Университет",
+        "correct": false
+      }
+    ],
+    "correct": "Поддержка стартапов"
+  },
+  {
+    "id": 107,
+    "question": "Технопарк — это?",
+    "answers": [
+      {
+        "text": "Завод",
+        "correct": false
+      },
+      {
+        "text": "Инновационная площадка",
+        "correct": true
+      },
+      {
+        "text": "Рынок",
+        "correct": false
+      },
+      {
+        "text": "Банк",
+        "correct": false
+      }
+    ],
+    "correct": "Инновационная площадка"
+  },
+  {
+    "id": 108,
+    "question": "Кластер — это?",
+    "answers": [
+      {
+        "text": "Одна фирма",
+        "correct": false
+      },
+      {
+        "text": "Группа компаний",
+        "correct": true
+      },
+      {
+        "text": "Государство",
+        "correct": false
+      },
+      {
+        "text": "Рынок",
+        "correct": false
+      }
+    ],
+    "correct": "Группа компаний"
+  },
+  {
+    "id": 109,
+    "question": "Инновационная стратегия?",
+    "answers": [
+      {
+        "text": "План развития инноваций",
+        "correct": true
+      },
+      {
+        "text": "Финансы",
+        "correct": false
+      },
+      {
+        "text": "Продажи",
+        "correct": false
+      },
+      {
+        "text": "Реклама",
+        "correct": false
+      }
+    ],
+    "correct": "План развития инноваций"
+  },
+  {
+    "id": 110,
+    "question": "Риск инноваций связан с?",
+    "answers": [
+      {
+        "text": "Успехом",
+        "correct": false
+      },
+      {
+        "text": "Неопределённостью",
+        "correct": true
+      },
+      {
+        "text": "Прибылью",
+        "correct": false
+      },
+      {
+        "text": "Продажами",
+        "correct": false
+      }
+    ],
+    "correct": "Неопределённостью"
+  },
+  {
+    "id": 111,
+    "question": "Инновационный проект — это?",
+    "answers": [
+      {
+        "text": "Любой проект",
+        "correct": false
+      },
+      {
+        "text": "Проект по внедрению новшеств",
+        "correct": true
+      },
+      {
+        "text": "Финансовый проект",
+        "correct": false
+      },
+      {
+        "text": "Рекламный проект",
+        "correct": false
+      }
+    ],
+    "correct": "Проект по внедрению новшеств"
+  },
+  {
+    "id": 112,
+    "question": "Основная задача инновационного менеджмента?",
+    "answers": [
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Эффективное управление инновациями",
+        "correct": true
+      },
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      },
+      {
+        "text": "Снижение прибыли",
+        "correct": false
+      }
+    ],
+    "correct": "Эффективное управление инновациями"
+  },
+  {
+    "id": 113,
+    "question": "Инновационная стратегия предприятия — это?",
+    "answers": [
+      {
+        "text": "План продаж",
+        "correct": false
+      },
+      {
+        "text": "План развития инноваций",
+        "correct": true
+      },
+      {
+        "text": "План рекламы",
+        "correct": false
+      },
+      {
+        "text": "Финансовый план",
+        "correct": false
+      }
+    ],
+    "correct": "План развития инноваций"
+  },
+  {
+    "id": 114,
+    "question": "Инновационная политика — это?",
+    "answers": [
+      {
+        "text": "Управление продажами",
+        "correct": false
+      },
+      {
+        "text": "Система мер по развитию инноваций",
+        "correct": true
+      },
+      {
+        "text": "Производственный процесс",
+        "correct": false
+      },
+      {
+        "text": "Рекламная деятельность",
+        "correct": false
+      }
+    ],
+    "correct": "Система мер по развитию инноваций"
+  },
+  {
+    "id": 115,
+    "question": "Государственная поддержка инноваций осуществляется через?",
+    "answers": [
+      {
+        "text": "Штрафы",
+        "correct": false
+      },
+      {
+        "text": "Субсидии и программы",
+        "correct": true
+      },
+      {
+        "text": "Ограничения",
+        "correct": false
+      },
+      {
+        "text": "Запреты",
+        "correct": false
+      }
+    ],
+    "correct": "Субсидии и программы"
+  },
+  {
+    "id": 116,
+    "question": "Инновационный потенциал организации — это?",
+    "answers": [
+      {
+        "text": "Доход",
+        "correct": false
+      },
+      {
+        "text": "Возможности к внедрению новшеств",
+        "correct": true
+      },
+      {
+        "text": "Расходы",
+        "correct": false
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      }
+    ],
+    "correct": "Возможности к внедрению новшеств"
+  },
+  {
+    "id": 117,
+    "question": "Коммерциализация инноваций — это?",
+    "answers": [
+      {
+        "text": "Исследование",
+        "correct": false
+      },
+      {
+        "text": "Выведение на рынок",
+        "correct": true
+      },
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Планирование",
+        "correct": false
+      }
+    ],
+    "correct": "Выведение на рынок"
+  },
+  {
+    "id": 118,
+    "question": "Основной источник инноваций?",
+    "answers": [
+      {
+        "text": "Традиции",
+        "correct": false
+      },
+      {
+        "text": "Наука и исследования",
+        "correct": true
+      },
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Реклама",
+        "correct": false
+      }
+    ],
+    "correct": "Наука и исследования"
+  },
+  {
+    "id": 119,
+    "question": "Инновации повышают?",
+    "answers": [
+      {
+        "text": "Убытки",
+        "correct": false
+      },
+      {
+        "text": "Конкурентоспособность",
+        "correct": true
+      },
+      {
+        "text": "Расходы",
+        "correct": false
+      },
+      {
+        "text": "Риски",
+        "correct": false
+      }
+    ],
+    "correct": "Конкурентоспособность"
+  },
+  {
+    "id": 120,
+    "question": "Конкуренция стимулирует?",
+    "answers": [
+      {
+        "text": "Стагнацию",
+        "correct": false
+      },
+      {
+        "text": "Инновации",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      }
+    ],
+    "correct": "Инновации"
+  },
+  {
+    "id": 121,
+    "question": "Основной фактор успеха инноваций?",
+    "answers": [
+      {
+        "text": "Случайность",
+        "correct": false
+      },
+      {
+        "text": "Эффективное управление",
+        "correct": true
+      },
+      {
+        "text": "Цена",
+        "correct": false
+      },
+      {
+        "text": "Реклама",
+        "correct": false
+      }
+    ],
+    "correct": "Эффективное управление"
+  },
+  {
+    "id": 122,
+    "question": "Каков результат инновационного проекта?",
+    "answers": [
+      {
+        "text": "товаров",
+        "correct": true
+      },
+      {
+        "text": "объект",
+        "correct": false
+      },
+      {
+        "text": "Субъектная экспертиза",
+        "correct": false
+      },
+      {
+        "text": "В какой области были наиболее изученные инновации",
+        "correct": false
+      }
+    ],
+    "correct": "товаров"
+  },
+  {
+    "id": 123,
+    "question": "Инновационная среда — это?",
+    "answers": [
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Условия для инновационной деятельности",
+        "correct": true
+      },
+      {
+        "text": "Рынок",
+        "correct": false
+      },
+      {
+        "text": "Продажи",
+        "correct": false
+      }
+    ],
+    "correct": "Условия для инновационной деятельности"
+  },
+  {
+    "id": 124,
+    "question": "Основной результат инноваций?",
+    "answers": [
+      {
+        "text": "Убыток",
+        "correct": false
+      },
+      {
+        "text": "Создание новой ценности",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      }
+    ],
+    "correct": "Создание новой ценности"
+  },
+  {
+    "id": 125,
+    "question": "Инновации способствуют?",
+    "answers": [
+      {
+        "text": "Спаду",
+        "correct": false
+      },
+      {
+        "text": "Экономическому развитию",
+        "correct": true
+      },
+      {
+        "text": "Стагнации",
+        "correct": false
+      },
+      {
+        "text": "Упадку",
+        "correct": false
+      }
+    ],
+    "correct": "Экономическому развитию"
+  },
+  {
+    "id": 126,
+    "question": "Важным направлением научно-технической политики является...",
+    "answers": [
+      {
+        "text": "защита прав интеллектуальной собственности",
+        "correct": true
+      },
+      {
+        "text": "защита национальной безопасности",
+        "correct": false
+      },
+      {
+        "text": "создание новой технологии",
+        "correct": false
+      },
+      {
+        "text": "разработка проектов",
+        "correct": false
+      }
+    ],
+    "correct": "защита прав интеллектуальной собственности"
+  },
+  {
+    "id": 127,
+    "question": "Основная цель инноваций?",
+    "answers": [
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      },
+      {
+        "text": "Повышение эффективности",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение рисков",
+        "correct": false
+      }
+    ],
+    "correct": "Повышение эффективности"
+  },
+  {
+    "id": 128,
+    "question": "Инновации связаны с?",
+    "answers": [
+      {
+        "text": "Прошлым",
+        "correct": false
+      },
+      {
+        "text": "Будущим",
+        "correct": true
+      },
+      {
+        "text": "Традициями",
+        "correct": false
+      },
+      {
+        "text": "Стабильностью",
+        "correct": false
+      }
+    ],
+    "correct": "Будущим"
+  },
+  {
+    "id": 129,
+    "question": "Инновации внедряются?",
+    "answers": [
+      {
+        "text": "Только в науке",
+        "correct": false
+      },
+      {
+        "text": "Во всех сферах",
+        "correct": true
+      },
+      {
+        "text": "Только в промышленности",
+        "correct": false
+      },
+      {
+        "text": "Только в IT",
+        "correct": false
+      }
+    ],
+    "correct": "Во всех сферах"
+  },
+  {
+    "id": 130,
+    "question": "Основной результат внедрения инноваций?",
+    "answers": [
+      {
+        "text": "Убыток",
+        "correct": false
+      },
+      {
+        "text": "Рост эффективности",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      }
+    ],
+    "correct": "Рост эффективности"
+  },
+  {
+    "id": 131,
+    "question": "Инновационная деятельность включает?",
+    "answers": [
+      {
+        "text": "Только исследования",
+        "correct": false
+      },
+      {
+        "text": "Исследования и внедрение",
+        "correct": true
+      },
+      {
+        "text": "Только продажи",
+        "correct": false
+      },
+      {
+        "text": "Только управление",
+        "correct": false
+      }
+    ],
+    "correct": "Исследования и внедрение"
+  },
+  {
+    "id": 132,
+    "question": "Инновации повышают?",
+    "answers": [
+      {
+        "text": "Издержки",
+        "correct": false
+      },
+      {
+        "text": "Конкурентоспособность",
+        "correct": true
+      },
+      {
+        "text": "Риски",
+        "correct": false
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      }
+    ],
+    "correct": "Конкурентоспособность"
+  },
+  {
+    "id": 133,
+    "question": "Инновации требуют?",
+    "answers": [
+      {
+        "text": "Только идей",
+        "correct": false
+      },
+      {
+        "text": "Идей и реализации",
+        "correct": true
+      },
+      {
+        "text": "Только денег",
+        "correct": false
+      },
+      {
+        "text": "Только труда",
+        "correct": false
+      }
+    ],
+    "correct": "Идей и реализации"
+  },
+  {
+    "id": 134,
+    "question": "Охранный документ, выдаваемый от имени государства объекту промышленной собственности и действующий в течение определенного периода времени?",
+    "answers": [
+      {
+        "text": "Патент",
+        "correct": true
+      },
+      {
+        "text": "Создание",
+        "correct": false
+      },
+      {
+        "text": "Вещество",
+        "correct": false
+      },
+      {
+        "text": "Лицензия",
+        "correct": false
+      }
+    ],
+    "correct": "Патент"
+  },
+  {
+    "id": 135,
+    "question": "Основной фактор инновационной экономики?",
+    "answers": [
+      {
+        "text": "Земля",
+        "correct": false
+      },
+      {
+        "text": "Знания",
+        "correct": true
+      },
+      {
+        "text": "Труд",
+        "correct": false
+      },
+      {
+        "text": "Капитал",
+        "correct": false
+      }
+    ],
+    "correct": "Знания"
+  },
+  {
+    "id": 136,
+    "question": "Инновации способствуют?",
+    "answers": [
+      {
+        "text": "Стагнации",
+        "correct": false
+      },
+      {
+        "text": "Экономическому росту",
+        "correct": true
+      },
+      {
+        "text": "Спаду",
+        "correct": false
+      },
+      {
+        "text": "Безработице",
+        "correct": false
+      }
+    ],
+    "correct": "Экономическому росту"
+  },
+  {
+    "id": 137,
+    "question": "Инновации влияют на?",
+    "answers": [
+      {
+        "text": "Только бизнес",
+        "correct": false
+      },
+      {
+        "text": "Экономику и общество",
+        "correct": true
+      },
+      {
+        "text": "Только рынок",
+        "correct": false
+      },
+      {
+        "text": "Только государство",
+        "correct": false
+      }
+    ],
+    "correct": "Экономику и общество"
+  },
+  {
+    "id": 138,
+    "question": "Чистые инвестиции - это:",
+    "answers": [
+      {
+        "text": "Валовые инвестиции без учета амортизации основных средств",
+        "correct": true
+      },
+      {
+        "text": "Затраты на замену старого оборудования",
+        "correct": false
+      },
+      {
+        "text": "Затраты на капитальный ремонт оборудования",
+        "correct": false
+      },
+      {
+        "text": "Затраты на модернизацию оборудования",
+        "correct": false
+      }
+    ],
+    "correct": "Валовые инвестиции без учета амортизации основных средств"
+  },
+  {
+    "id": 139,
+    "question": "Инновационный менеджмент — это?",
+    "answers": [
+      {
+        "text": "Управление финансами",
+        "correct": false
+      },
+      {
+        "text": "Управление инновациями",
+        "correct": true
+      },
+      {
+        "text": "Управление персоналом",
+        "correct": false
+      },
+      {
+        "text": "Управление продажами",
+        "correct": false
+      }
+    ],
+    "correct": "Управление инновациями"
+  },
+  {
+    "id": 140,
+    "question": "Основной этап инновационного процесса?",
+    "answers": [
+      {
+        "text": "Продажа",
+        "correct": false
+      },
+      {
+        "text": "Исследование",
+        "correct": true
+      },
+      {
+        "text": "Реклама",
+        "correct": false
+      },
+      {
+        "text": "Контроль",
+        "correct": false
+      }
+    ],
+    "correct": "Исследование"
+  },
+  {
+    "id": 141,
+    "question": "Жизненный цикл инновации включает?",
+    "answers": [
+      {
+        "text": "Один этап",
+        "correct": false
+      },
+      {
+        "text": "Несколько этапов",
+        "correct": true
+      },
+      {
+        "text": "Только производство",
+        "correct": false
+      },
+      {
+        "text": "Только продажу",
+        "correct": false
+      }
+    ],
+    "correct": "Несколько этапов"
+  },
+  {
+    "id": 142,
+    "question": "Стартап — это?",
+    "answers": [
+      {
+        "text": "Крупная компания",
+        "correct": false
+      },
+      {
+        "text": "Новый бизнес",
+        "correct": true
+      },
+      {
+        "text": "Государственное предприятие",
+        "correct": false
+      },
+      {
+        "text": "Банк",
+        "correct": false
+      }
+    ],
+    "correct": "Новый бизнес"
+  },
+  {
+    "id": 143,
+    "question": "Венчурный капитал — это?",
+    "answers": [
+      {
+        "text": "Безрисковый",
+        "correct": false
+      },
+      {
+        "text": "Рисковый капитал",
+        "correct": true
+      },
+      {
+        "text": "Государственный бюджет",
+        "correct": false
+      },
+      {
+        "text": "Кредит",
+        "correct": false
+      }
+    ],
+    "correct": "Рисковый капитал"
+  },
+  {
+    "id": 144,
+    "question": "Бизнес-инкубатор — это?",
+    "answers": [
+      {
+        "text": "Завод",
+        "correct": false
+      },
+      {
+        "text": "Поддержка стартапов",
+        "correct": true
+      },
+      {
+        "text": "Банк",
+        "correct": false
+      },
+      {
+        "text": "Рынок",
+        "correct": false
+      }
+    ],
+    "correct": "Поддержка стартапов"
+  },
+  {
+    "id": 145,
+    "question": "Технопарк — это?",
+    "answers": [
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Инновационный центр",
+        "correct": true
+      },
+      {
+        "text": "Магазин",
+        "correct": false
+      },
+      {
+        "text": "Банк",
+        "correct": false
+      }
+    ],
+    "correct": "Инновационный центр"
+  },
+  {
+    "id": 146,
+    "question": "Кластер — это?",
+    "answers": [
+      {
+        "text": "Одна фирма",
+        "correct": false
+      },
+      {
+        "text": "Группа взаимосвязанных компаний",
+        "correct": true
+      },
+      {
+        "text": "Государство",
+        "correct": false
+      },
+      {
+        "text": "Рынок",
+        "correct": false
+      }
+    ],
+    "correct": "Группа взаимосвязанных компаний"
+  },
+  {
+    "id": 147,
+    "question": "Инновационная стратегия — это?",
+    "answers": [
+      {
+        "text": "План продаж",
+        "correct": false
+      },
+      {
+        "text": "План развития инноваций",
+        "correct": true
+      },
+      {
+        "text": "Реклама",
+        "correct": false
+      },
+      {
+        "text": "Финансы",
+        "correct": false
+      }
+    ],
+    "correct": "План развития инноваций"
+  },
+  {
+    "id": 148,
+    "question": "Основной риск инноваций?",
+    "answers": [
+      {
+        "text": "Прибыль",
+        "correct": false
+      },
+      {
+        "text": "Неопределённость",
+        "correct": true
+      },
+      {
+        "text": "Успех",
+        "correct": false
+      },
+      {
+        "text": "Продажи",
+        "correct": false
+      }
+    ],
+    "correct": "Неопределённость"
+  },
+  {
+    "id": 149,
+    "question": "Что понимается под модернизацией гражданина?",
+    "answers": [
+      {
+        "text": "адаптировать его знания и духовность к современным требованиям",
+        "correct": true
+      },
+      {
+        "text": "Обеспечение гражданина высшим образованием",
+        "correct": false
+      },
+      {
+        "text": "Гражданин придумывает больше инновационных идей",
+        "correct": false
+      },
+      {
+        "text": "идти в ногу со временем",
+        "correct": false
+      }
+    ],
+    "correct": "адаптировать его знания и духовность к современным требованиям"
+  },
+  {
+    "id": 150,
+    "question": "Инновации способствуют?",
+    "answers": [
+      {
+        "text": "Стагнации",
+        "correct": false
+      },
+      {
+        "text": "Экономическому росту",
+        "correct": true
+      },
+      {
+        "text": "Спаду",
+        "correct": false
+      },
+      {
+        "text": "Безработице",
+        "correct": false
+      }
+    ],
+    "correct": "Экономическому росту"
+  },
+  {
+    "id": 151,
+    "question": "Цифровая экономика основана на?",
+    "answers": [
+      {
+        "text": "Земле",
+        "correct": false
+      },
+      {
+        "text": "Данных",
+        "correct": true
+      },
+      {
+        "text": "Труде",
+        "correct": false
+      },
+      {
+        "text": "Ресурсах",
+        "correct": false
+      }
+    ],
+    "correct": "Данных"
+  },
+  {
+    "id": 152,
+    "question": "Инновации повышают?",
+    "answers": [
+      {
+        "text": "Издержки",
+        "correct": false
+      },
+      {
+        "text": "Конкурентоспособность",
+        "correct": true
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      },
+      {
+        "text": "Риски",
+        "correct": false
+      }
+    ],
+    "correct": "Конкурентоспособность"
+  },
+  {
+    "id": 153,
+    "question": "Глобализация способствует?",
+    "answers": [
+      {
+        "text": "Изоляции",
+        "correct": false
+      },
+      {
+        "text": "Распространению инноваций",
+        "correct": true
+      },
+      {
+        "text": "Спаду",
+        "correct": false
+      },
+      {
+        "text": "Ограничению технологий",
+        "correct": false
+      }
+    ],
+    "correct": "Распространению инноваций"
+  },
+  {
+    "id": 154,
+    "question": "Интеллектуальная собственность — это?",
+    "answers": [
+      {
+        "text": "Материальные ресурсы",
+        "correct": false
+      },
+      {
+        "text": "Результаты умственной деятельности",
+        "correct": true
+      },
+      {
+        "text": "Оборудование",
+        "correct": false
+      },
+      {
+        "text": "Деньги",
+        "correct": false
+      }
+    ],
+    "correct": "Результаты умственной деятельности"
+  },
+  {
+    "id": 155,
+    "question": "Патент защищает?",
+    "answers": [
+      {
+        "text": "Бренд",
+        "correct": false
+      },
+      {
+        "text": "Изобретение",
+        "correct": true
+      },
+      {
+        "text": "Продажи",
+        "correct": false
+      },
+      {
+        "text": "Рекламу",
+        "correct": false
+      }
+    ],
+    "correct": "Изобретение"
+  },
+  {
+    "id": 156,
+    "question": "Лицензия — это?",
+    "answers": [
+      {
+        "text": "Запрет",
+        "correct": false
+      },
+      {
+        "text": "Разрешение на использование",
+        "correct": true
+      },
+      {
+        "text": "Налог",
+        "correct": false
+      },
+      {
+        "text": "Штраф",
+        "correct": false
+      }
+    ],
+    "correct": "Разрешение на использование"
+  },
+  {
+    "id": 157,
+    "question": "Авторское право защищает?",
+    "answers": [
+      {
+        "text": "Идею",
+        "correct": false
+      },
+      {
+        "text": "Произведение",
+        "correct": true
+      },
+      {
+        "text": "Деньги",
+        "correct": false
+      },
+      {
+        "text": "Производство",
+        "correct": false
+      }
+    ],
+    "correct": "Произведение"
+  },
+  {
+    "id": 158,
+    "question": "Инновационный потенциал страны — это?",
+    "answers": [
+      {
+        "text": "Доход",
+        "correct": false
+      },
+      {
+        "text": "Возможности развития инноваций",
+        "correct": true
+      },
+      {
+        "text": "Расходы",
+        "correct": false
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      }
+    ],
+    "correct": "Возможности развития инноваций"
+  },
+  {
+    "id": 159,
+    "question": "Экономический рост зависит от?",
+    "answers": [
+      {
+        "text": "Только ресурсов",
+        "correct": false
+      },
+      {
+        "text": "Инноваций",
+        "correct": true
+      },
+      {
+        "text": "Только труда",
+        "correct": false
+      },
+      {
+        "text": "Только капитала",
+        "correct": false
+      }
+    ],
+    "correct": "Инноваций"
+  },
+  {
+    "id": 160,
+    "question": "Инновации в сельском хозяйстве?",
+    "answers": [
+      {
+        "text": "Не важны",
+        "correct": false
+      },
+      {
+        "text": "Повышают урожайность",
+        "correct": true
+      },
+      {
+        "text": "Увеличивают убытки",
+        "correct": false
+      },
+      {
+        "text": "Снижают эффективность",
+        "correct": false
+      }
+    ],
+    "correct": "Повышают урожайность"
+  },
+  {
+    "id": 161,
+    "question": "Инновации в промышленности?",
+    "answers": [
+      {
+        "text": "Снижают производительность",
+        "correct": false
+      },
+      {
+        "text": "Повышают эффективность",
+        "correct": true
+      },
+      {
+        "text": "Увеличивают затраты",
+        "correct": false
+      },
+      {
+        "text": "Не используются",
+        "correct": false
+      }
+    ],
+    "correct": "Повышают эффективность"
+  },
+  {
+    "id": 162,
+    "question": "Инновации в сфере услуг?",
+    "answers": [
+      {
+        "text": "Не применяются",
+        "correct": false
+      },
+      {
+        "text": "Улучшают качество обслуживания",
+        "correct": true
+      },
+      {
+        "text": "Снижают прибыль",
+        "correct": false
+      },
+      {
+        "text": "Увеличивают риск",
+        "correct": false
+      }
+    ],
+    "correct": "Улучшают качество обслуживания"
+  },
+  {
+    "id": 163,
+    "question": "Инновации в образовании?",
+    "answers": [
+      {
+        "text": "Не важны",
+        "correct": false
+      },
+      {
+        "text": "Повышают качество обучения",
+        "correct": true
+      },
+      {
+        "text": "Снижают уровень знаний",
+        "correct": false
+      },
+      {
+        "text": "Увеличивают расходы",
+        "correct": false
+      }
+    ],
+    "correct": "Повышают качество обучения"
+  },
+  {
+    "id": 164,
+    "question": "Инновации в медицине?",
+    "answers": [
+      {
+        "text": "Ухудшают лечение",
+        "correct": false
+      },
+      {
+        "text": "Улучшают диагностику и лечение",
+        "correct": true
+      },
+      {
+        "text": "Увеличивают риск",
+        "correct": false
+      },
+      {
+        "text": "Не применяются",
+        "correct": false
+      }
+    ],
+    "correct": "Улучшают диагностику и лечение"
+  },
+  {
+    "id": 165,
+    "question": "Основной фактор инновационного развития?",
+    "answers": [
+      {
+        "text": "Случайность",
+        "correct": false
+      },
+      {
+        "text": "Научно-технический прогресс",
+        "correct": true
+      },
+      {
+        "text": "Погода",
+        "correct": false
+      },
+      {
+        "text": "Традиции",
+        "correct": false
+      }
+    ],
+    "correct": "Научно-технический прогресс"
+  },
+  {
+    "id": 166,
+    "question": "Инновационная инфраструктура включает?",
+    "answers": [
+      {
+        "text": "Только заводы",
+        "correct": false
+      },
+      {
+        "text": "Технопарки и инкубаторы",
+        "correct": true
+      },
+      {
+        "text": "Только банки",
+        "correct": false
+      },
+      {
+        "text": "Только рынки",
+        "correct": false
+      }
+    ],
+    "correct": "Технопарки и инкубаторы"
+  },
+  {
+    "id": 167,
+    "question": "Основной элемент инновационной системы?",
+    "answers": [
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Наука",
+        "correct": true
+      },
+      {
+        "text": "Реклама",
+        "correct": false
+      },
+      {
+        "text": "Продажи",
+        "correct": false
+      }
+    ],
+    "correct": "Наука"
+  },
+  {
+    "id": 168,
+    "question": "Открытие - это",
+    "answers": [
+      {
+        "text": "Процесс получения ранее неизвестной информации или обнаружения ранее неизвестных природных явлений",
+        "correct": true
+      },
+      {
+        "text": "Открытие инноваций в природных процессах",
+        "correct": false
+      },
+      {
+        "text": "Открытие инноваций в технологических процессах",
+        "correct": false
+      },
+      {
+        "text": "Создание новых методов труда и управления",
+        "correct": false
+      }
+    ],
+    "correct": "Процесс получения ранее неизвестной информации или обнаружения ранее неизвестных природных явлений"
+  },
+  {
+    "id": 169,
+    "question": "Инновационная деятельность требует?",
+    "answers": [
+      {
+        "text": "Минимум ресурсов",
+        "correct": false
+      },
+      {
+        "text": "Комплекс ресурсов",
+        "correct": true
+      },
+      {
+        "text": "Только труда",
+        "correct": false
+      },
+      {
+        "text": "Только капитала",
+        "correct": false
+      }
+    ],
+    "correct": "Комплекс ресурсов"
+  },
+  {
+    "id": 170,
+    "question": "Инновации связаны с?",
+    "answers": [
+      {
+        "text": "Прошлым",
+        "correct": false
+      },
+      {
+        "text": "Будущим",
+        "correct": true
+      },
+      {
+        "text": "Традициями",
+        "correct": false
+      },
+      {
+        "text": "Стабильностью",
+        "correct": false
+      }
+    ],
+    "correct": "Будущим"
+  },
+  {
+    "id": 171,
+    "question": "Основная цель инноваций?",
+    "answers": [
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      },
+      {
+        "text": "Создание ценности",
+        "correct": true
+      },
+      {
+        "text": "Снижение прибыли",
+        "correct": false
+      },
+      {
+        "text": "Увеличение риска",
+        "correct": false
+      }
+    ],
+    "correct": "Создание ценности"
+  },
+  {
+    "id": 172,
+    "question": "Инновации влияют на?",
+    "answers": [
+      {
+        "text": "Только бизнес",
+        "correct": false
+      },
+      {
+        "text": "Экономику и общество",
+        "correct": true
+      },
+      {
+        "text": "Только рынок",
+        "correct": false
+      },
+      {
+        "text": "Только государство",
+        "correct": false
+      }
+    ],
+    "correct": "Экономику и общество"
+  },
+  {
+    "id": 173,
+    "question": "Инновации требуют?",
+    "answers": [
+      {
+        "text": "Только идей",
+        "correct": false
+      },
+      {
+        "text": "Идей и реализации",
+        "correct": true
+      },
+      {
+        "text": "Только денег",
+        "correct": false
+      },
+      {
+        "text": "Только труда",
+        "correct": false
+      }
+    ],
+    "correct": "Идей и реализации"
+  },
+  {
+    "id": 174,
+    "question": "Инновационная экономика характеризуется?",
+    "answers": [
+      {
+        "text": "Стабильностью",
+        "correct": false
+      },
+      {
+        "text": "Динамичностью",
+        "correct": true
+      },
+      {
+        "text": "Медленным развитием",
+        "correct": false
+      },
+      {
+        "text": "Отсутствием изменений",
+        "correct": false
+      }
+    ],
+    "correct": "Динамичностью"
+  },
+  {
+    "id": 175,
+    "question": "Основной фактор инновационной экономики?",
+    "answers": [
+      {
+        "text": "Земля",
+        "correct": false
+      },
+      {
+        "text": "Знания",
+        "correct": true
+      },
+      {
+        "text": "Труд",
+        "correct": false
+      },
+      {
+        "text": "Капитал",
+        "correct": false
+      }
+    ],
+    "correct": "Знания"
+  },
+  {
+    "id": 176,
+    "question": "К каким расходам относятся прямые материальные затраты и прямые затраты на оплату труда?",
+    "answers": [
+      {
+        "text": "Затраты, включенные в себестоимость продукта",
+        "correct": true
+      },
+      {
+        "text": "Некоторые расходы, связанные с продажей продукции",
+        "correct": false
+      },
+      {
+        "text": "Некоторые административные расходы",
+        "correct": false
+      },
+      {
+        "text": "Затраты на продукцию",
+        "correct": false
+      }
+    ],
+    "correct": "Затраты, включенные в себестоимость продукта"
+  },
+  {
+    "id": 177,
+    "question": "Инновации повышают?",
+    "answers": [
+      {
+        "text": "Издержки",
+        "correct": false
+      },
+      {
+        "text": "Конкурентоспособность",
+        "correct": true
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      },
+      {
+        "text": "Риски",
+        "correct": false
+      }
+    ],
+    "correct": "Конкурентоспособность"
+  },
+  {
+    "id": 178,
+    "question": "Основной результат инноваций?",
+    "answers": [
+      {
+        "text": "Убыток",
+        "correct": false
+      },
+      {
+        "text": "Новая ценность",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      }
+    ],
+    "correct": "Новая ценность"
+  },
+  {
+    "id": 179,
+    "question": "Инновации внедряются?",
+    "answers": [
+      {
+        "text": "Только в науке",
+        "correct": false
+      },
+      {
+        "text": "Во всех сферах",
+        "correct": true
+      },
+      {
+        "text": "Только в промышленности",
+        "correct": false
+      },
+      {
+        "text": "Только в IT",
+        "correct": false
+      }
+    ],
+    "correct": "Во всех сферах"
+  },
+  {
+    "id": 180,
+    "question": "Основной источник инноваций?",
+    "answers": [
+      {
+        "text": "Традиции",
+        "correct": false
+      },
+      {
+        "text": "Наука",
+        "correct": true
+      },
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Реклама",
+        "correct": false
+      }
+    ],
+    "correct": "Наука"
+  },
+  {
+    "id": 181,
+    "question": "Диверсификация это...?",
+    "answers": [
+      {
+        "text": "Расширить ассортимент продуктов?",
+        "correct": true
+      },
+      {
+        "text": "Разработка нового продукта",
+        "correct": false
+      },
+      {
+        "text": "Модернизация",
+        "correct": false
+      },
+      {
+        "text": "Изучение рыночной инфраструктуры",
+        "correct": false
+      }
+    ],
+    "correct": "Расширить ассортимент продуктов?"
+  },
+  {
+    "id": 182,
+    "question": "Инновационная деятельность включает?",
+    "answers": [
+      {
+        "text": "Только исследования",
+        "correct": false
+      },
+      {
+        "text": "Исследования и внедрение",
+        "correct": true
+      },
+      {
+        "text": "Только продажи",
+        "correct": false
+      },
+      {
+        "text": "Только управление",
+        "correct": false
+      }
+    ],
+    "correct": "Исследования и внедрение"
+  },
+  {
+    "id": 183,
+    "question": "Один из постоянных участников инновационного процесса?",
+    "answers": [
+      {
+        "text": "Страна",
+        "correct": true
+      },
+      {
+        "text": "Общество",
+        "correct": false
+      },
+      {
+        "text": "Организации",
+        "correct": false
+      },
+      {
+        "text": "Бизнесмены",
+        "correct": false
+      }
+    ],
+    "correct": "Страна"
+  },
+  {
+    "id": 184,
+    "question": "Основная задача инноваций?",
+    "answers": [
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      },
+      {
+        "text": "Повышение эффективности",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение риска",
+        "correct": false
+      }
+    ],
+    "correct": "Повышение эффективности"
+  },
+  {
+    "id": 185,
+    "question": "Инновации способствуют?",
+    "answers": [
+      {
+        "text": "Упадку",
+        "correct": false
+      },
+      {
+        "text": "Развитию",
+        "correct": true
+      },
+      {
+        "text": "Стагнации",
+        "correct": false
+      },
+      {
+        "text": "Спаду",
+        "correct": false
+      }
+    ],
+    "correct": "Развитию"
+  },
+  {
+    "id": 186,
+    "question": "Что изучает конкурентоспособность экономического субъекта?",
+    "answers": [
+      {
+        "text": "Инновационная экономика",
+        "correct": true
+      },
+      {
+        "text": "Экономические взгляды",
+        "correct": false
+      },
+      {
+        "text": "Виды техники",
+        "correct": false
+      },
+      {
+        "text": "Рыночная торговля",
+        "correct": false
+      }
+    ],
+    "correct": "Инновационная экономика"
+  },
+  {
+    "id": 187,
+    "question": "Основной результат внедрения инноваций?",
+    "answers": [
+      {
+        "text": "Убыток",
+        "correct": false
+      },
+      {
+        "text": "Рост эффективности",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      }
+    ],
+    "correct": "Рост эффективности"
+  },
+  {
+    "id": 188,
+    "question": "Целью какой науки является обеспечение устойчивого развития?",
+    "answers": [
+      {
+        "text": "инновационная экономика",
+        "correct": true
+      },
+      {
+        "text": "ботаника",
+        "correct": false
+      },
+      {
+        "text": "география",
+        "correct": false
+      },
+      {
+        "text": "геометрия",
+        "correct": false
+      }
+    ],
+    "correct": "инновационная экономика"
+  },
+  {
+    "id": 189,
+    "question": "Инновационная экономика?",
+    "answers": [
+      {
+        "text": "Статична",
+        "correct": false
+      },
+      {
+        "text": "Постоянно развивается",
+        "correct": true
+      },
+      {
+        "text": "Не меняется",
+        "correct": false
+      },
+      {
+        "text": "Упрощается",
+        "correct": false
+      }
+    ],
+    "correct": "Постоянно развивается"
+  },
+  {
+    "id": 190,
+    "question": "Инновации влияют на?",
+    "answers": [
+      {
+        "text": "Только бизнес",
+        "correct": false
+      },
+      {
+        "text": "Все сферы жизни",
+        "correct": true
+      },
+      {
+        "text": "Только рынок",
+        "correct": false
+      },
+      {
+        "text": "Только государство",
+        "correct": false
+      }
+    ],
+    "correct": "Все сферы жизни"
+  },
+  {
+    "id": 191,
+    "question": "Основной драйвер инноваций?",
+    "answers": [
+      {
+        "text": "Случайность",
+        "correct": false
+      },
+      {
+        "text": "Конкуренция",
+        "correct": true
+      },
+      {
+        "text": "Погода",
+        "correct": false
+      },
+      {
+        "text": "Традиции",
+        "correct": false
+      }
+    ],
+    "correct": "Конкуренция"
+  },
+  {
+    "id": 192,
+    "question": "Что является основой предпринимательской деятельности?",
+    "answers": [
+      {
+        "text": "Инновационная активность",
+        "correct": true
+      },
+      {
+        "text": "Производство",
+        "correct": false
+      },
+      {
+        "text": "Создавать новые идеи",
+        "correct": false
+      },
+      {
+        "text": "Реформирование экономики",
+        "correct": false
+      }
+    ],
+    "correct": "Инновационная активность"
+  },
+  {
+    "id": 193,
+    "question": "Инновации повышают?",
+    "answers": [
+      {
+        "text": "Расходы",
+        "correct": false
+      },
+      {
+        "text": "Производительность",
+        "correct": true
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      },
+      {
+        "text": "Риски",
+        "correct": false
+      }
+    ],
+    "correct": "Производительность"
+  },
+  {
+    "id": 194,
+    "question": "Основной результат инноваций?",
+    "answers": [
+      {
+        "text": "Убыток",
+        "correct": false
+      },
+      {
+        "text": "Создание ценности",
+        "correct": true
+      },
+      {
+        "text": "Снижение качества",
+        "correct": false
+      },
+      {
+        "text": "Увеличение затрат",
+        "correct": false
+      }
+    ],
+    "correct": "Создание ценности"
+  },
+  {
+    "id": 195,
+    "question": "Инновации способствуют?",
+    "answers": [
+      {
+        "text": "Спаду",
+        "correct": false
+      },
+      {
+        "text": "Развитию экономики",
+        "correct": true
+      },
+      {
+        "text": "Упадку",
+        "correct": false
+      },
+      {
+        "text": "Стагнации",
+        "correct": false
+      }
+    ],
+    "correct": "Развитию экономики"
+  },
+  {
+    "id": 196,
+    "question": "Инновационная экономика основана на?",
+    "answers": [
+      {
+        "text": "Ресурсах",
+        "correct": false
+      },
+      {
+        "text": "Знаниях",
+        "correct": true
+      },
+      {
+        "text": "Земле",
+        "correct": false
+      },
+      {
+        "text": "Труде",
+        "correct": false
+      }
+    ],
+    "correct": "Знаниях"
+  },
+  {
+    "id": 197,
+    "question": "Что означает слово \"расход\"?",
+    "answers": [
+      {
+        "text": "Общая сумма, выплачиваемая за  рабочих",
+        "correct": false
+      },
+      {
+        "text": "Средства, затраченные на производство",
+        "correct": true
+      },
+      {
+        "text": "Тратить деньги",
+        "correct": false
+      },
+      {
+        "text": "Разработка",
+        "correct": false
+      }
+    ],
+    "correct": "Средства, затраченные на производство"
+  },
+  {
+    "id": 198,
+    "question": "Какие виды расходов существуют?",
+    "answers": [
+      {
+        "text": "Переменные и постоянные издержки",
+        "correct": true
+      },
+      {
+        "text": "Постоянные расходы",
+        "correct": false
+      },
+      {
+        "text": "Затраты на продукцию",
+        "correct": false
+      },
+      {
+        "text": "Государственные расходы",
+        "correct": false
+      },
+      {
+        "text": "Убытки",
+        "correct": false
+      }
+    ],
+    "correct": "Переменные и постоянные издержки"
+  },
+  {
+    "id": 199,
+    "question": "Постоянные участники сотрудничества?",
+    "answers": [
+      {
+        "text": "Наука, государство и предприниматели",
+        "correct": true
+      },
+      {
+        "text": "Ученые, изобретатели\n\n===\n\nТворческие личности",
+        "correct": false
+      },
+      {
+        "text": "Граждане и государство",
+        "correct": false
+      }
+    ],
+    "correct": "Наука, государство и предприниматели"
+  },
+  {
+    "id": 200,
+    "question": "Инновации — это?",
+    "answers": [
+      {
+        "text": "Теория",
+        "correct": false
+      },
+      {
+        "text": "Внедрённые новшества",
+        "correct": true
+      },
+      {
+        "text": "Старые технологии",
+        "correct": false
+      },
+      {
+        "text": "Производство",
+        "correct": false
+      }
+    ],
+    "correct": "Внедрённые новшества"
+  }
+]
